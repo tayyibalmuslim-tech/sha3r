@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحليل أكاديمي لميمية طرفة «سائلوا عنا الذي يعرفنا» — مختارات ابن الشجري (١٢)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+  :root {
+    --parchment: #FAF6EE;
+    --parchment-deep: #F0E8D8;
+    --ink: #2C1810;
+    --ink-light: #5C4033;
+    --gold: #B8860B;
+    --gold-light: #D4A843;
+    --gold-faint: rgba(184, 134, 11, 0.08);
+    --rust: #8B3A2F;
+    --teal: #1A6B5A;
+    --teal-light: #E8F4F0;
+    --purple: #5B4B8A;
+    --purple-light: #F2EFFA;
+    --blue: #2C4B7C;
+    --blue-light: #EAF0FA;
+    --border: #D4C5A9;
+    --shadow: rgba(44, 24, 16, 0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+    background: var(--parchment);
+    color: var(--ink);
+    line-height: 2;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* === HEADER === */
+  .hero {
+    background: linear-gradient(170deg, #2C1810 0%, #3D2418 40%, #4A2E1C 100%);
+    color: var(--parchment);
+    padding: 70px 40px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg, transparent, transparent 40px,
+      rgba(184, 134, 11, 0.03) 40px, rgba(184, 134, 11, 0.03) 41px
+    );
+    pointer-events: none;
+  }
+
+  .hero-ornament { font-size: 26px; color: var(--gold); letter-spacing: 12px; margin-bottom: 22px; opacity: 0.7; }
+
+  .hero h1 {
+    font-family: 'Amiri', serif;
+    font-size: clamp(24px, 4.2vw, 38px);
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+
+  .hero .subtitle {
+    font-size: 18px;
+    color: var(--gold-light);
+    font-family: 'Amiri', serif;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+
+  .hero .academic-note {
+    font-size: 14px;
+    color: var(--parchment-deep);
+    opacity: 0.85;
+    max-width: 640px;
+    margin: 18px auto 0;
+    line-height: 1.9;
+  }
+
+  .meta-grid { display: flex; justify-content: center; gap: 36px; flex-wrap: wrap; margin-top: 26px; }
+  .meta-item { text-align: center; }
+  .meta-label { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); margin-bottom: 4px; }
+  .meta-value { font-size: 15px; color: var(--parchment-deep); }
+
+  /* === INTRO / MUQADDIMAH ACADEMIC SECTIONS === */
+  .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  .academic-block {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px;
+    margin: 36px 0;
+    box-shadow: 0 2px 12px var(--shadow);
+  }
+
+  .academic-block h2 {
+    font-family: 'Amiri', serif;
+    font-size: 24px;
+    color: var(--rust);
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold-faint);
+  }
+
+  .academic-block h3 {
+    font-family: 'Amiri', serif;
+    font-size: 19px;
+    color: var(--teal);
+    margin: 20px 0 10px;
+  }
+
+  .academic-block p { color: var(--ink-light); line-height: 2.15; margin-bottom: 12px; text-align: justify; }
+  .academic-block ul, .academic-block ol { color: var(--ink-light); line-height: 2.1; margin: 10px 0 10px 0; padding-right: 28px; }
+  .academic-block li { margin-bottom: 8px; }
+
+  .source-tag {
+    display: inline-block;
+    font-size: 12px;
+    background: var(--gold-faint);
+    color: var(--rust);
+    padding: 2px 10px;
+    border-radius: 12px;
+    margin-inline-start: 6px;
+  }
+
+  /* === TOOLBAR === */
+  .toolbar {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(250, 246, 238, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 24px;
+    display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;
+  }
+
+  .toolbar button {
+    font-family: 'Noto Naskh Arabic', serif;
+    font-size: 14px; padding: 6px 18px;
+    border: 1px solid var(--border); border-radius: 20px;
+    background: #fff; color: var(--ink-light); cursor: pointer;
+    transition: all 0.2s;
+  }
+  .toolbar button:hover { background: var(--ink); color: var(--parchment); border-color: var(--ink); }
+
+  /* === SECTION DIVIDER === */
+  .section-divider {
+    text-align: center;
+    margin: 48px 0 24px;
+    color: var(--gold);
+    font-size: 20px;
+    letter-spacing: 10px;
+    opacity: 0.6;
+  }
+
+  .movement-header {
+    text-align: center;
+    margin: 56px 0 20px;
+  }
+  .movement-header .badge {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--gold-light);
+    padding: 8px 24px;
+    border-radius: 24px;
+    font-family: 'Amiri', serif;
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+  .movement-header p {
+    color: var(--ink-light);
+    font-size: 14px;
+    max-width: 600px;
+    margin: 6px auto 0;
+    line-height: 1.8;
+  }
+
+  /* === VERSE CARD === */
+  .verse-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px var(--shadow);
+    transition: box-shadow 0.3s ease;
+  }
+  .verse-card:hover { box-shadow: 0 4px 24px rgba(44, 24, 16, 0.1); }
+
+  .verse-header {
+    display: flex; align-items: center; gap: 16px;
+    padding: 18px 26px; cursor: pointer; user-select: none;
+    background: linear-gradient(90deg, rgba(184,134,11,0.04), transparent);
+    border-bottom: 1px solid var(--border);
+    transition: background 0.2s;
+  }
+  .verse-header:hover { background: linear-gradient(90deg, rgba(184,134,11,0.08), transparent); }
+
+  .verse-number {
+    width: 38px; height: 38px; background: var(--ink); color: var(--gold-light);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 700; flex-shrink: 0; font-family: 'Amiri', serif;
+  }
+
+  .verse-text {
+    flex: 1; font-family: 'Amiri', serif; font-size: 20px; line-height: 1.9; color: var(--ink);
+  }
+  .verse-text .hemistich-separator { display: inline-block; width: 22px; text-align: center; color: var(--gold); font-size: 13px; }
+
+  .toggle-icon {
+    width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 0.3s ease, border-color 0.3s; flex-shrink: 0;
+    color: var(--ink-light); font-size: 13px;
+  }
+  .verse-card.open .toggle-icon { transform: rotate(180deg); border-color: var(--gold); color: var(--gold); }
+
+  .verse-body { display: none; padding: 26px; }
+  .verse-card.open .verse-body { display: block; }
+
+  .analysis-section { margin-bottom: 24px; }
+  .analysis-section:last-child { margin-bottom: 0; }
+
+  .section-title {
+    font-family: 'Amiri', serif; font-size: 17px; font-weight: 700; color: var(--rust);
+    margin-bottom: 10px; padding-bottom: 6px; border-bottom: 2px solid var(--gold-faint);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .section-title .icon { font-size: 15px; }
+  .analysis-section p { color: var(--ink-light); line-height: 2.1; margin-bottom: 8px; text-align: justify; }
+
+  .vocab-item { padding: 8px 16px; margin-bottom: 6px; background: var(--gold-faint); border-radius: 6px; border-right: 3px solid var(--gold); }
+  .vocab-term { font-weight: 700; color: var(--ink); font-family: 'Amiri', serif; }
+
+  .irab-item { padding: 6px 16px; margin-bottom: 4px; background: var(--teal-light); border-radius: 6px; border-right: 3px solid var(--teal); font-size: 15px; }
+  .irab-term { font-weight: 700; color: var(--teal); font-family: 'Amiri', serif; }
+
+  .balagha-item { padding: 10px 16px; margin-bottom: 8px; background: #FFF8F0; border-radius: 6px; border-right: 3px solid var(--rust); }
+  .balagha-term { font-weight: 700; color: var(--rust); font-family: 'Amiri', serif; }
+
+  .context-box { padding: 16px 20px; background: linear-gradient(135deg, var(--gold-faint), rgba(26,107,90,0.04)); border-radius: 8px; border: 1px solid var(--border); }
+  .music-box { padding: 16px 20px; background: var(--purple-light); border-radius: 8px; border-right: 3px solid var(--purple); }
+
+  .scholarly-item { padding: 10px 16px; margin-bottom: 8px; background: #F0F5FF; border-radius: 6px; border-right: 3px solid #4169A0; font-size: 15px; }
+  .scholarly-term { font-weight: 700; color: #4169A0; font-family: 'Amiri', serif; }
+
+  /* === SUMMARY === */
+  .summary-section { background: var(--ink); color: var(--parchment); padding: 56px 40px; margin-top: 48px; }
+  .summary-section h2 { font-family: 'Amiri', serif; font-size: 26px; color: var(--gold-light); text-align: center; margin-bottom: 36px; }
+  .summary-content { max-width: 820px; margin: 0 auto; }
+
+  .evolution-step { display: flex; gap: 16px; margin-bottom: 18px; align-items: flex-start; }
+  .evolution-badge {
+    background: var(--gold); color: var(--ink); padding: 4px 12px; border-radius: 20px;
+    font-size: 12px; font-weight: 700; white-space: nowrap; flex-shrink: 0; margin-top: 8px;
+  }
+  .evolution-text { color: var(--parchment-deep); line-height: 2; }
+  .evolution-text strong { color: var(--gold-light); }
+
+  .summary-paragraph { margin-top: 30px; padding-top: 30px; border-top: 1px solid rgba(184,134,11,0.2); }
+  .summary-paragraph h3 { font-family: 'Amiri', serif; font-size: 20px; color: var(--gold-light); margin-bottom: 14px; }
+  .summary-paragraph p { color: var(--parchment-deep); line-height: 2.2; text-align: justify; }
+
+  .biblio-list { list-style: none; padding: 0; }
+  .biblio-list li {
+    color: var(--parchment-deep); line-height: 1.9; margin-bottom: 12px;
+    padding-right: 20px; border-right: 2px solid var(--gold);
+    font-size: 14.5px;
+  }
+
+  footer { text-align: center; padding: 28px; color: var(--ink-light); font-size: 13px; border-top: 1px solid var(--border); }
+
+  @media (max-width: 600px) {
+    .hero { padding: 44px 18px 36px; }
+    .meta-grid { gap: 18px; }
+    .verse-header { padding: 13px 14px; gap: 9px; }
+    .verse-text { font-size: 17px; }
+    .verse-body { padding: 15px; }
+    .toolbar { gap: 6px; }
+    .toolbar button { font-size: 12px; padding: 5px 11px; }
+    .summary-section { padding: 36px 18px; }
+    .academic-block { padding: 20px; }
+  }
+
+  @media print {
+    .toolbar { display: none; }
+    .verse-body { display: block !important; }
+    .toggle-icon { display: none; }
+    .hero { background: #333 !important; -webkit-print-color-adjust: exact; }
+  }
+
+  /* ============================================================ */
+  /* === الملحق التحليلي المكمّل: أنماط الأقسام التسعة الإضافية === */
+  /* ============================================================ */
+
+  .appendix-divider {
+    text-align: center; margin: 60px 0 30px; position: relative;
+  }
+  .appendix-divider::before {
+    content: ''; position: absolute; top: 50%; right: 0; left: 0; height: 1px;
+    background: var(--border); z-index: 0;
+  }
+  .appendix-divider span {
+    position: relative; z-index: 1; background: var(--parchment); padding: 0 24px;
+    color: var(--gold); font-family: 'Amiri', serif; font-size: 15px; letter-spacing: 3px;
+  }
+
+  .appendix-intro {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 32px; margin-bottom: 8px; box-shadow: 0 2px 12px var(--shadow);
+  }
+  .appendix-intro h2 { font-family:'Amiri',serif; font-size: 24px; color: var(--rust); margin-bottom: 14px; }
+  .appendix-intro p { color: var(--ink-light); line-height: 2.15; text-align: justify; }
+
+  .nav-map {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+    margin: 24px 0 8px;
+  }
+  .nav-map a {
+    display: block; text-decoration: none; background: #fff; border: 1px solid var(--border);
+    border-radius: 8px; padding: 14px 16px; color: var(--ink); font-size: 13.5px;
+    box-shadow: 0 2px 8px var(--shadow); transition: 0.2s;
+  }
+  .nav-map a:hover { border-color: var(--gold); box-shadow: 0 4px 16px var(--shadow); }
+  .nav-map .num { color: var(--gold); font-weight: 700; font-family:'Amiri',serif; margin-left:6px; }
+  @media (max-width: 720px) { .nav-map { grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 460px) { .nav-map { grid-template-columns: 1fr; } }
+
+  .module {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 36px;
+    margin: 32px 0;
+    box-shadow: 0 2px 12px var(--shadow);
+    scroll-margin-top: 70px;
+  }
+  .module-eyebrow {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 13px; letter-spacing: 2px; color: var(--gold); text-transform: uppercase;
+    margin-bottom: 10px; font-weight: 600;
+  }
+  .module-eyebrow .n { background: var(--ink); color: var(--gold-light); width: 26px; height: 26px;
+    border-radius: 50%; display:flex; align-items:center; justify-content:center; font-size: 13px; letter-spacing:0; flex-shrink:0; }
+  .module h2 {
+    font-family: 'Amiri', serif;
+    font-size: 25px;
+    color: var(--rust);
+    margin-bottom: 8px;
+  }
+  .module .module-sub {
+    color: var(--ink-light); font-size: 14.5px; font-style: italic; margin-bottom: 22px;
+    padding-bottom: 18px; border-bottom: 2px solid var(--gold-faint);
+  }
+  .module h3 {
+    font-family: 'Amiri', serif; font-size: 19px; color: var(--teal); margin: 26px 0 12px;
+  }
+  .module p { color: var(--ink-light); line-height: 2.15; margin-bottom: 12px; text-align: justify; }
+  .module ul, .module ol { color: var(--ink-light); line-height: 2.1; margin: 10px 0 14px; padding-right: 28px; }
+  .module li { margin-bottom: 8px; }
+
+  .rule-badge {
+    display:inline-block; font-size:11.5px; color:var(--blue); background:var(--blue-light);
+    border-radius: 10px; padding:2px 10px; margin-inline-start:6px; font-family:'Noto Naskh Arabic',serif;
+  }
+
+  .vchip {
+    display:inline-block; background: var(--ink); color: var(--gold-light); border-radius: 6px;
+    padding: 1px 9px; font-size: 13px; font-family:'Amiri',serif; margin-inline-end: 4px;
+  }
+
+  .item-box { padding: 12px 18px; margin-bottom: 10px; border-radius: 7px; }
+  .item-term { font-weight: 700; font-family: 'Amiri', serif; display:block; margin-bottom:3px; }
+
+  .box-teal   { background: var(--teal-light); border-right: 3px solid var(--teal); }
+  .box-teal .item-term { color: var(--teal); }
+  .box-rust   { background: #FFF8F0; border-right: 3px solid var(--rust); }
+  .box-rust .item-term { color: var(--rust); }
+  .box-gold   { background: var(--gold-faint); border-right: 3px solid var(--gold); }
+  .box-gold .item-term { color: var(--ink); }
+  .box-blue   { background: var(--blue-light); border-right: 3px solid var(--blue); }
+  .box-blue .item-term { color: var(--blue); }
+  .box-purple { background: var(--purple-light); border-right: 3px solid var(--purple); }
+  .box-purple .item-term { color: var(--purple); }
+
+  table.data-table { width: 100%; border-collapse: collapse; margin: 14px 0 20px; font-size: 14.5px; }
+  table.data-table th { background: var(--ink); color: var(--gold-light); padding: 9px 12px; text-align: right; font-family:'Amiri',serif; font-weight:700; }
+  table.data-table td { padding: 9px 12px; border-bottom: 1px solid var(--border); color: var(--ink-light); vertical-align: top; }
+  table.data-table tr:nth-child(even) td { background: rgba(184,134,11,0.03); }
+
+  .freq-bar-row { display:flex; align-items:center; gap: 10px; margin-bottom: 8px; }
+  .freq-bar-label { width: 130px; flex-shrink:0; font-size: 13.5px; color: var(--ink); font-weight:600; }
+  .freq-bar-track { flex:1; background: var(--parchment-deep); border-radius: 4px; height: 16px; overflow:hidden; }
+  .freq-bar-fill { height:100%; border-radius:4px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  .freq-bar-count { width: 30px; text-align:left; font-size:13px; color:var(--ink-light); flex-shrink:0; }
+
+  .scan-list { display: flex; flex-direction: column; gap: 6px; margin: 10px 0 20px; }
+  .scan-row { display:flex; gap: 12px; align-items: flex-start; padding: 8px 12px; border-radius: 6px; background: var(--parchment); border: 1px solid var(--border); font-size: 14px; }
+  .scan-row .vnum { flex-shrink:0; width: 28px; height:28px; border-radius:50%; background: var(--ink); color:var(--gold-light); display:flex; align-items:center; justify-content:center; font-size:13px; font-family:'Amiri',serif; }
+  .scan-row .vtext { color: var(--ink-light); }
+  .scan-row .vtext b { color: var(--ink); }
+
+  .verse-cite {
+    font-family:'Amiri',serif; font-size: 18px; color: var(--ink); background: var(--parchment-deep);
+    border-radius: 6px; padding: 10px 16px; margin: 10px 0; display:inline-block;
+  }
+
+  .diagram-box { background: var(--parchment); border: 1px dashed var(--gold); border-radius: 10px; padding: 20px; margin: 16px 0; text-align:center; }
+
+  .method-note {
+    background: linear-gradient(135deg, var(--gold-faint), rgba(26,107,90,0.04));
+    border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; margin: 16px 0; font-size: 14.5px;
+  }
+  .method-note strong { color: var(--rust); }
+
+  @media (max-width: 600px) {
+    .module { padding: 20px; }
+    .freq-bar-label { width: 90px; font-size: 12px; }
+  }
+
+  .shajari-box{background:#FBF3E4;border-right:4px solid var(--gold);padding:14px 18px;border-radius:6px}
+  .sh-verse{font-family:'Amiri',serif;font-size:19px;color:var(--ink);margin-bottom:6px}
+  .sh-note{font-size:15px;color:var(--ink-light);line-height:2}
+  .pg{font-size:12px;background:var(--gold-faint);border:1px solid var(--border);border-radius:12px;padding:1px 10px;margin-right:8px;color:var(--ink-light)}
+  .tbl-wrap{overflow-x:auto;margin:10px 0}
+  .src-table td.riw{font-family:'Amiri',serif;font-size:17px}
+  mark{background:#F6DFA8;color:var(--rust);padding:0 3px;border-radius:3px}
+  .muted{color:#8a7a6a;font-size:14px}
+  .clean-list{margin:8px 24px 12px 0}
+  .clean-list li{margin-bottom:6px}
+  .academic-block h4{color:var(--teal);margin:14px 0 6px;font-size:17px}
+  .data-table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0}
+  .data-table th{background:var(--parchment-deep);color:var(--rust);padding:8px;border:1px solid var(--border)}
+  .data-table td{padding:7px 9px;border:1px solid var(--border);vertical-align:top}
+  .vchip{display:inline-block;background:var(--gold-faint);border:1px solid var(--border);border-radius:10px;padding:0 7px;font-size:12px;text-decoration:none;color:var(--ink)}
+  .book-banner{background:var(--teal-light);border:1px solid #b9d9cf;color:var(--teal);text-align:center;padding:10px;font-size:14px}
+  @media print{.verse-body{display:block!important}.toolbar,.ai-disclosure{display:none}}
+</style>
+</head>
+<body>
+<div class="ai-disclosure" style="background:#4A2E1C;color:#F0E8D8;text-align:center;padding:10px 20px;font-size:13px;line-height:1.8;">
+  ⚠️ تنبيه: هذا المحتوى تم إعداده بمساعدة الذكاء الاصطناعي وقد يحتوي على أخطاء في الشرح والتحليل والإعراب والضبط، يُرجى المراجعة والتحقق من كل معلومة في مصادرها قبل اعتمادها في أي عمل أكاديمي. نصوص ابن الشجري وجداول التخريج منقولة آلياً من النسخ الرقمية للمصادر المذكورة، والضبط بالشكل اجتهاد يحتاج مراجعة.
+</div>
+<div class="book-banner">📘 مختارات شعراء العرب لابن الشجري — القسم الأول — القصيدة ١٢ من ١٢ · <a href="../index.html">العودة إلى الفهرس</a></div>
+<header class="hero">
+  <div class="hero-ornament">✦ ✦ ✦</div>
+  <h1>سائِلُوا عَنّا الَّذِي يَعْرِفُنا ... بِقُوانا يَوْمَ تَحْلاقِ اللِّمَمْ</h1>
+  <div class="subtitle">تحليل أكاديمي شامل لميمية طرفة في فخر بكر بيوم التحالق (حرب البسوس) — بيتاً بيتاً، برواية ابن الشجري، مع دراسة مسألة صحة النسبة</div>
+  <p class="academic-note">دراسة نصية محققة تُثبت نص ابن الشجري (طبعة الاعتماد ١٩٢٥، ص٣٩-٤١) في ١٩ بيتاً، مع تنبيهه على أن الأصمعي لم يعرفها، وتقابله بالأغاني ولسان العرب، وتدرس صلتها الوثيقة بالرائية السابقة (١١).</p>
+  <div class="meta-grid">
+    <div class="meta-item"><div class="meta-label">الشاعر</div><div class="meta-value">طرفة بن العبد البكري — جاهلي (ت نحو ٥٦٩م)، والنسبة موضع نظر</div></div>
+    <div class="meta-item"><div class="meta-label">البحر</div><div class="meta-value">الرمل التام — العروض محذوفة «فاعلن» والضرب محذوف «فاعلن»</div></div>
+    <div class="meta-item"><div class="meta-label">القافية</div><div class="meta-value">ميمية مقيدة (ساكنة الروي) مجردة، متداركة (/٥//٥)</div></div>
+    <div class="meta-item"><div class="meta-label">الغرض</div><div class="meta-value">الفخر القبلي الخالص: الحرب، السيادة، الكرم، الحلم، السلاح، الخيل</div></div>
+    <div class="meta-item"><div class="meta-label">عدد الأبيات</div><div class="meta-value">١٩ بيتاً</div></div>
+  </div>
+</header>
+<div class="toolbar">
+  <button onclick="expandAll()">فتح الكل</button>
+  <button onclick="collapseAll()">إغلاق الكل</button>
+  <button onclick="document.getElementById('intro1').scrollIntoView({behavior:'smooth'})">المقدمة الأكاديمية</button>
+  <button onclick="document.getElementById('v1').scrollIntoView({behavior:'smooth'})">الأبيات</button>
+  <button onclick="document.getElementById('m1').scrollIntoView({behavior:'smooth'})">الملحق التحليلي</button>
+  <button onclick="document.getElementById('fin1').scrollIntoView({behavior:'smooth'})">الخلاصة والمصادر</button>
+</div>
+<main class="container">
+<div id="intro1" class="academic-block"><h2>أولاً: المقدمة الأكاديمية — التوثيق ومسألة النسبة</h2><h3>١. عبارة ابن الشجري</h3>
+<p>يقدّم ابن الشجري القصيدة بعبارة نقدية بالغة الأهمية: <strong>«وقال طرفة، أثبتها المفضّل وأبو عبيدة، ولم يعرفها الأصمعي»</strong>. وهي الإشارة التوثيقية الوحيدة في القصيدة، إذ لم يشرح بعدها أي بيت.</p>
+<ul class="clean-list"><li>فالقصيدة من رواية <strong>الكوفيين</strong> (المفضل الضبي) ومن رواية أبي عبيدة البصري، دون الأصمعي.</li><li>وإنكار الأصمعي، أو عدم معرفته، من أقوى قرائن الشك في النسبة عند القدماء؛ فهو أوثق رواة الشعر الجاهلي عندهم.</li></ul>
+<h3>٢. المناسبة: يوم التحالق</h3>
+<ul class="clean-list"><li>«يوم تحلاق اللمم» هو <strong>يوم التحالق</strong> أو <strong>يوم قِضَة</strong>، من أيام حرب البسوس بين بكر وتغلب؛ وفيه حلقت بكر رؤوسها علامةً يعرف بها بعضهم بعضاً.</li><li>قال أبو الفرج: «وأما مقاتل فزعم أنهم قالوا: اتخذوا علماً يعرف به بعضكم بعضاً فتحالقوا، وفيه يقول طرفة: سائلوا عنا...»، وذكر أن البيتين غنّاهما ابن محرز، وقيل معبد (الأغاني ج٥ ص٥٠).</li><li>وفي أخبار الفند الزماني: «وكان مشهده في يوم التحالق الذي يقول فيه طرفة: سائلوا عنا...» (الأغاني ج٢٤ ص٨٤).</li></ul>
+<h3>٣. الإشكال التاريخي</h3>
+<ul class="clean-list"><li>يوم قضة من أواخر حرب البسوس في الربع الأول من القرن السادس الميلادي على أرجح التقديرات، وطرفة مات شاباً (نحو ٥٦٩م)، فيصعب أن يكون شهده.</li><li>فإما أن يكون «نا» في «سائلوا عنا» ضمير <strong>الذاكرة القبلية</strong> (بكر كلها)، فيفخر الشاعر بيومٍ لم يحضره كما يفخر بأيام آبائه؛ وإما أن تكون القصيدة <strong>منحولة</strong> نُسبت إلى طرفة لشهرته، وهو ما يتسق مع عدم معرفة الأصمعي بها.</li></ul>
+<h3>٤. التشابه مع الرائية</h3>
+<p>القصيدة شديدة الشبه بأبيات الفخر في الرائية (١١)، على البحر نفسه (الرمل) وبمعانٍ وتراكيب متطابقة أحياناً:</p>
+<div class="tbl-wrap"><table class="data-table"><tr><th>الميمية</th><th>الرائية</th><th>المشترك</th></tr><tr><td><a class="vchip" href="#v7">٧</a> نُقُلٌ للّحم في مشتاتنا</td><td>ب٣٧ نحن في المشتاة ندعو الجفلى</td><td>الكرم في الشتاء</td></tr><tr><td><a class="vchip" href="#v10">١٠</a> واضحو الأوجه معروفو العلم</td><td>ب٥٢ واضحو الأوجه في المحفل غرّ</td><td>اللفظ نفسه</td></tr><tr><td><a class="vchip" href="#v12">١٢</a> وفحولٍ هيكلاتٍ وُقُحٍ ... أعوجيات</td><td>ب٤٤-ب٤٥ أعوجيات... ذكور وقح</td><td>الخيل وصفاتها</td></tr><tr><td><a class="vchip" href="#v16">١٦</a> خلّل الداعي بدعوى ثم عمّ</td><td>ب٣٧ ندعو الجفلى لا ترى الآدب ينتقر</td><td>الدعوة العامة</td></tr><tr><td><a class="vchip" href="#v18">١٨</a> ونكرّ الخيل في مكروهها ... حين لا يعطف إلا ذو كرم</td><td>ب٤١ نمسك الخيل على مكروهها ... حين لا يمسكها إلا الصبر</td><td>بنية البيت كاملة</td></tr><tr><td><a class="vchip" href="#v19">١٩</a> نذر الأبطال صرعى بينها</td><td>ب٥١ تذر الأبطال صرعى بينها</td><td>الصدر بعينه</td></tr></table></div>
+<p>هذا التطابق يحتمل ثلاثة تفسيرات: (أ) أن طرفة يكرر نفسه؛ (ب) أن ناظماً متأخراً بنى قصيدة على قوالب الرائية ونسبها إليه؛ (ج) أن القصيدتين كانتا قصيدة واحدة ثم انفصلتا مع اختلاف الروي. والتفسير (ب) يتسق أكثر مع شك الأصمعي.</p>
+<h3>٥. البنية</h3>
+<div class="tbl-wrap"><table class="data-table"><tr><th>الحركة</th><th>الأبيات</th><th>المضمون</th></tr><tr><td>التحدي بيوم التحالق</td><td><a class="vchip" href="#v1">١</a>-<a class="vchip" href="#v2">٢</a></td><td>سلوا من يعرفنا</td></tr><tr><td>السيادة والكرم والحلم</td><td><a class="vchip" href="#v3">٣</a>-<a class="vchip" href="#v10">١٠</a></td><td>الرئيس، الجار، المحروب، المجلس، النسب</td></tr><tr><td>السلاح والخيل</td><td><a class="vchip" href="#v11">١١</a>-<a class="vchip" href="#v15">١٥</a></td><td>السيوف، الفحول، الحوافر</td></tr><tr><td>النجدة والحرب</td><td><a class="vchip" href="#v16">١٦</a>-<a class="vchip" href="#v19">١٩</a></td><td>تلبية الداعي، الكرّ، صرعى الأبطال</td></tr></table></div></div><div id="intro2" class="academic-block"><h2>منهج ابن الشجري في هذه القصيدة (إحصاء آلي)</h2><div class="tbl-wrap"><table class="data-table"><tr><th>المؤشر</th><th>القيمة</th></tr><tr><td>عدد أبيات القصيدة في رواية ابن الشجري</td><td>١٩</td></tr><tr><td>أبيات علّق عليها ابن الشجري</td><td>٠ (٠٪)</td></tr><tr><td>إشارات إلى اختلاف الرواية (يروى/في أخرى/نسخة)</td><td>٠</td></tr><tr><td>شواهد شعرية استشهد بها في الشرح</td><td>٠</td></tr><tr><td>الأعلام الذين نقل عنهم</td><td>لم ينقل عن أحد بالاسم</td></tr></table></div>
+<ul class="clean-list"><li><strong>لا شرح البتة</strong>: هي القصيدة الوحيدة في القسم الأول التي لم يشرح ابن الشجري منها بيتاً، واكتفى بالتنبيه التوثيقي في صدرها. ويُحتمل أنه رأى أن ما فيها من غريب قد شُرح في الرائية التي قبلها مباشرة.</li><li><strong>حس النقد التوثيقي</strong>: نقله «لم يعرفها الأصمعي» يدل على أن ابن الشجري يقابل بين روايات الكوفيين والبصريين، ولا يكتفي بالنقل.</li></ul></div><div id="intro3" class="academic-block"><h2>جدول تخريج القصيدة في المصادر (آلي)</h2><div class="tbl-wrap"><table class="data-table"><tr><th>المصدر</th><th>عدد الأبيات الواردة فيه</th><th>الأبيات</th><th>أبيات فيها خلاف رواية</th></tr><tr><td>الأغاني</td><td>٢</td><td><a class=vchip href=#v1>١</a>، <a class=vchip href=#v2>٢</a></td><td>—</td></tr><tr><td>لسان العرب</td><td>٤</td><td><a class=vchip href=#v2>٢</a>، <a class=vchip href=#v4>٤</a>، <a class=vchip href=#v9>٩</a>، <a class=vchip href=#v14>١٤</a></td><td>٤</td></tr></table></div>
+<p>القصيدة غير موجودة في المفضليات المطبوعة رغم قول ابن الشجري «أثبتها المفضل»، فيكون المقصود رواية المفضل لديوان طرفة لا كتاب «المفضليات». ولم يحفظ الأغاني منها إلا البيتين الأولين، واللسان أربعة أبيات، أحدها <a class="vchip" href="#v9">٩</a> بقوله «قال الشاعر» دون تسمية.</p></div>
+<div class="academic-block"><h2>ثانياً: التحليل بيتاً بيتاً</h2><p>لكل بيت: نص ابن الشجري وشرحه كما في طبعة الاعتماد (١٩٢٥)، ثم المعنى، فالمعجم، فالصرف، فالإعراب، فالبلاغة، فالعروض، ثم تحقيق الرواية بجدول تخريج آلي من سبعة مصادر، فالشواهد، فالملاحظة النقدية.</p></div>
+<div class="verse-card" id="v1"><div class="verse-header" onclick="toggleVerse('v1')"><span class="verse-number">١</span><span class="verse-text">سائِلُوا عَنّا الَّذِي يَعْرِفُنا <span class="hemistich-separator">●</span> بِقُوانا يَوْمَ تَحْلاقِ اللِّمَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٣٩</span></div><div class="shajari-box"><div class="sh-verse">سائلوا عنا الذي يعرفنا ... بقوانا يوم تحلاق اللمم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>اسألوا عنا من يعرف قوتنا يوم حلقنا شعور رؤوسنا (يوم التحالق).</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">القُوى:</span> جمع قوة.</div><div class="vocab-item"><span class="vocab-term">التِّحلاق:</span> مصدر على «تِفعال» للمبالغة، من الحلق.</div><div class="vocab-item"><span class="vocab-term">اللِّمم:</span> جمع لِمّة، الشعر المجاوز شحمة الأذن.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🧩</span> الصرف والاشتقاق</div><div class="vocab-item"><span class="vocab-term">تحلاق:</span> مصدر «حلق» على «تِفعال» بكسر التاء، وهو نادر (كتِبيان وتِلقاء)؛ والقياس فتح التاء في «تَفعال» للتكثير.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">سائلوا:</span> فعل أمر وفاعل.</div><div class="irab-item"><span class="irab-term">عنا:</span> متعلقان بـ«سائلوا».</div><div class="irab-item"><span class="irab-term">الذي:</span> موصول مفعول به.</div><div class="irab-item"><span class="irab-term">يعرفنا:</span> جملة الصلة.</div><div class="irab-item"><span class="irab-term">بقوانا:</span> متعلقان بـ«يعرفنا».</div><div class="irab-item"><span class="irab-term">يومَ:</span> ظرف زمان متعلق بـ«قوانا».</div><div class="irab-item"><span class="irab-term">تحلاق:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">اللمم:</span> مضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الأمر للتحدي:</span> «سائلوا» يجعل الخصوم أنفسهم شهوداً.</div><div class="balagha-item"><span class="balagha-term">الكناية:</span> «يوم تحلاق اللمم» عن يوم قضة، فالعلامة تقوم مقام الاسم.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فاعلاتن فعلن ‖ فعلاتن فاعلاتن فاعلن.</p><p>البحر الرمل التام، والقافية مقيدة؛ والمطلع غير مصرّع (يعرفنا / اللمم)، وهو مما يُلاحظ في قصيدة فخر.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🔀</span> تحقيق الرواية وتخريج البيت</div><div class="tbl-wrap"><table class="data-table src-table"><tr><th>المصدر</th><th>الموضع</th><th>الشطر</th><th>نص الرواية (المخالف لرواية ابن الشجري مظلَّل)</th><th>الحكم</th></tr><tr><td>الأغاني</td><td>ج٥ ص٥٠</td><td>الصدر</td><td class="riw">سائلوا عنا الذي يعرفنا</td><td>مطابق</td></tr><tr><td>الأغاني</td><td>ج٥ ص٥٠</td><td>العجز</td><td class="riw">بقوانا يوم تحلاق اللمم</td><td>مطابق</td></tr><tr><td>الأغاني</td><td>ج٢٤ ص٨٥</td><td>الصدر</td><td class="riw">سائلوا عنا الذي يعرفنا</td><td>مطابق</td></tr><tr><td>الأغاني</td><td>ج٢٤ ص٨٥</td><td>العجز</td><td class="riw">بقوانا يوم تحلاق اللمم</td><td>مطابق</td></tr></table></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📚</span> الشاهد النحوي واللغوي</div><div class="scholarly-item"><span class="scholarly-term">صيغة «تِفعال»:</span> «تِحلاق» شاهد على المصدر المكسور التاء، وهو مما يذكره الصرفيون في المسموع.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎓</span> ملاحظة نقدية أكاديمية</div><div class="scholarly-item"><span class="scholarly-term">الغناء:</span> البيتان الأولان مما غُنّي في العصر الأموي (ابن محرز أو معبد)، كما في الأغاني (ج٥ ص٥٠).</div></div></div></div><div class="verse-card" id="v2"><div class="verse-header" onclick="toggleVerse('v2')"><span class="verse-number">٢</span><span class="verse-text">يَوْمَ تُبْدِي البِيضُ عَنْ أَسْوُقِها <span class="hemistich-separator">●</span> وَتَلُفُّ الخَيْلُ أَعْراجَ النَّعَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">يوم تبدي البيض عن أسوقها ... وتلف الخيل أعراج النعم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>يوم تكشف النساء البيض عن سوقهن (هرباً أو تحريضاً)، وتلفّ الخيلُ قطعانَ الإبل الكثيرة.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">البيض:</span> النساء.</div><div class="vocab-item"><span class="vocab-term">أسوقها:</span> جمع ساق، وفي الأغاني «أسؤقها» بالهمز.</div><div class="vocab-item"><span class="vocab-term">الأعراج:</span> جمع عَرْج، القطيع الكثير من الإبل، قال أبو حاتم: «إذا جاوزت الإبل المائتين وقاربت الألف فهي عرج» (اللسان عرج).</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">يومَ:</span> بدل من «يوم» في البيت الأول.</div><div class="irab-item"><span class="irab-term">تبدي البيضُ:</span> فعل وفاعل، والجملة مضاف إليه.</div><div class="irab-item"><span class="irab-term">عن أسوقها:</span> متعلقان بـ«تبدي»، والمفعول محذوف.</div><div class="irab-item"><span class="irab-term">وتلفّ الخيلُ:</span> معطوف.</div><div class="irab-item"><span class="irab-term">أعراجَ:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">النعم:</span> مضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الكناية:</span> «تبدي البيض عن أسوقها» عن شدة الهول، وقد ورد في خبر الأغاني (ج٢٤ ص٨٥) أن بنتي الفند تجرّدتا يومئذ تحرّضان بكراً؛ فالكناية لها مرجع تاريخي.</div><div class="balagha-item"><span class="balagha-term">الاستعارة:</span> «تلفّ الخيل» جعل الخيل تجمع الإبل كما يُلفّ الثوب.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فاعلاتن فعلن ‖ فعلاتن فاعلاتن فاعلن.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🔀</span> تحقيق الرواية وتخريج البيت</div><div class="tbl-wrap"><table class="data-table src-table"><tr><th>المصدر</th><th>الموضع</th><th>الشطر</th><th>نص الرواية (المخالف لرواية ابن الشجري مظلَّل)</th><th>الحكم</th></tr><tr><td>الأغاني</td><td>ج٥ ص٥٠</td><td>الصدر</td><td class="riw">يوم تبدي البيض عن أسؤقها</td><td>مطابق</td></tr><tr><td>الأغاني</td><td>ج٥ ص٥٠</td><td>العجز</td><td class="riw">وتلف الخيل أعراج النعم</td><td>مطابق</td></tr><tr><td>الأغاني</td><td>ج٢٤ ص٨٥</td><td>الصدر</td><td class="riw">يوم تبدي البيض عن أسؤقها</td><td>مطابق</td></tr><tr><td>الأغاني</td><td>ج٢٤ ص٨٥</td><td>العجز</td><td class="riw">وتلف الخيل أعراج النعم</td><td>مطابق</td></tr><tr><td>لسان العرب</td><td>مادة (عرج)</td><td>الصدر</td><td class="riw">يوم تبدي البيض عن أسوقها</td><td>مطابق</td></tr><tr><td>لسان العرب</td><td>مادة (عرج)</td><td>العجز</td><td class="riw">وتلف الخيل أعراج <mark>النعموقا</mark></td><td><b>مخالف</b></td></tr></table></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📚</span> الشاهد النحوي واللغوي</div><div class="scholarly-item"><span class="scholarly-term">الشاهد المعجمي:</span> في اللسان (عرج) على «الأعراج».</div><div class="scholarly-item"><span class="scholarly-term">جمع «ساق»:</span> «أسوُق / أسؤُق» شاهد على همز الواو المضمومة جوازاً.</div></div></div></div><div class="verse-card" id="v3"><div class="verse-header" onclick="toggleVerse('v3')"><span class="verse-number">٣</span><span class="verse-text">أَجْدَرُ النّاسِ بِرَأْسٍ صِلْدِمٍ <span class="hemistich-separator">●</span> حازِمِ الأَمْرِ ضَرُوبٍ لِلْبُهَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">أجدر الناس برأس صلدم ... حازم الأمر ضروب للبهم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>نحن أجدر الناس بأن يكون لنا رئيس قويّ صلب، حازم الأمر، ضرّاب للأبطال.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">الرأس:</span> الرئيس.</div><div class="vocab-item"><span class="vocab-term">الصِّلدم:</span> الصلب الشديد.</div><div class="vocab-item"><span class="vocab-term">البُهَم:</span> جمع بُهمة، الفارس الذي لا يُدرى من أين يؤتى.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">أجدرُ:</span> خبر لمبتدأ محذوف (نحن).</div><div class="irab-item"><span class="irab-term">الناس:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">برأسٍ:</span> متعلقان بـ«أجدر».</div><div class="irab-item"><span class="irab-term">صلدمٍ:</span> نعت.</div><div class="irab-item"><span class="irab-term">حازمِ:</span> نعت ثانٍ.</div><div class="irab-item"><span class="irab-term">الأمر:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">ضروبٍ:</span> نعت ثالث.</div><div class="irab-item"><span class="irab-term">للبهم:</span> متعلقان بـ«ضروب».</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">صيغة المبالغة:</span> «ضروب» عاملة بحرف الجر.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فعلاتن فاعلن ‖ فاعلاتن فعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v4"><div class="verse-header" onclick="toggleVerse('v4')"><span class="verse-number">٤</span><span class="verse-text">كامِلٍ يَجْمَعُ آلاءَ الفَتى <span class="hemistich-separator">●</span> نَبِهٍ سَيِّدِ ساداتٍ خِضَمّْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">كامل يجمع آلاء الفتى ... نبه سيد سادات خضم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>(رئيس) كامل يجمع خصال الفتوة، شريف مشهور، سيد السادة، كثير العطاء.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">الآلاء:</span> النعم، والمراد الخصال الحميدة.</div><div class="vocab-item"><span class="vocab-term">النَّبِه:</span> الشريف المعروف، قال اللسان (نبه): «ورجل نَبِه ونبيه إذا كان معروفاً شريفاً، ومنه قول طرفة يمدح رجلاً».</div><div class="vocab-item"><span class="vocab-term">الخِضَمّ:</span> الكثير العطاء.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">كاملٍ:</span> نعت رابع لـ«رأس».</div><div class="irab-item"><span class="irab-term">يجمع:</span> جملة نعت.</div><div class="irab-item"><span class="irab-term">آلاءَ:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">الفتى:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">نبهٍ:</span> نعت.</div><div class="irab-item"><span class="irab-term">سيّدِ:</span> نعت.</div><div class="irab-item"><span class="irab-term">ساداتٍ:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">خضمّ:</span> نعت.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">تتابع النعوت:</span> ثمانية نعوت في بيتين (<a class="vchip" href="#v3">٣</a>-<a class="vchip" href="#v4">٤</a>) دون عطف، فهو «إطناب بالتعديد» يرسم صورة الرئيس المثالي.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فعلاتن فاعلن ‖ فعلاتن فعلاتن فاعلن.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🔀</span> تحقيق الرواية وتخريج البيت</div><div class="tbl-wrap"><table class="data-table src-table"><tr><th>المصدر</th><th>الموضع</th><th>الشطر</th><th>نص الرواية (المخالف لرواية ابن الشجري مظلَّل)</th><th>الحكم</th></tr><tr><td>لسان العرب</td><td>مادة (نبه)</td><td>الصدر</td><td class="riw">كامل يجمع <mark>آلأ</mark> الفتى</td><td><b>مخالف</b></td></tr><tr><td>لسان العرب</td><td>مادة (نبه)</td><td>العجز</td><td class="riw">نبه سيد سادات خضم</td><td>مطابق</td></tr></table></div><div class="context-box"><p>في اللسان: «آلأَ الفتى»، والمعنى واحد.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎓</span> ملاحظة نقدية أكاديمية</div><div class="scholarly-item"><span class="scholarly-term">فهم صاحب اللسان:</span> قال «يمدح رجلاً»، فقرأ البيتين مدحاً لفرد، والسياق يجعله وصفاً للرئيس الذي يستحقه القوم.</div></div></div></div><div class="verse-card" id="v5"><div class="verse-header" onclick="toggleVerse('v5')"><span class="verse-number">٥</span><span class="verse-text">خَيْرُ حَيٍّ مِنْ مَعَدٍّ عُلِمُوا <span class="hemistich-separator">●</span> لِكَفِيٍّ وَلِجارٍ وَابْنِ عَمّْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">خير حي من معد علموا ... لكفي ولجار وابن عم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>نحن خير حيٍّ من معدّ في علم الناس، لمن يكفينا، وللجار، ولابن العم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">معدّ:</span> معدّ بن عدنان.</div><div class="vocab-item"><span class="vocab-term">الكَفِيّ:</span> النظير الكفء، أو الذي يكفي.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">خيرُ:</span> خبر لمبتدأ محذوف.</div><div class="irab-item"><span class="irab-term">حيٍّ:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">من معدّ:</span> متعلقان بمحذوف نعت.</div><div class="irab-item"><span class="irab-term">عُلموا:</span> فعل مبني للمجهول، والواو نائب فاعل، والجملة نعت.</div><div class="irab-item"><span class="irab-term">لكفيٍّ:</span> متعلقان بـ«خير».</div><div class="irab-item"><span class="irab-term">ولجار وابن عمّ:</span> معطوفات.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">التقسيم:</span> ثلاث دوائر للعلاقة: الكفء، والجار، والقريب.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فاعلاتن فعلن ‖ فعلاتن فعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v6"><div class="verse-header" onclick="toggleVerse('v6')"><span class="verse-number">٦</span><span class="verse-text">نَجْبُرُ المَحْرُوبَ فِينا مالَهُ <span class="hemistich-separator">●</span> بِقِبابٍ وَجِفانٍ وَخَدَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">نجبر المحروب فينا ماله ... بقباب وجفان وخدم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>نعوّض من سُلب ماله فينا بقباب (للسكن) وجفان (للطعام) وخدم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">المحروب:</span> المسلوب ماله.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">نجبر:</span> مضارع، والفاعل مستتر.</div><div class="irab-item"><span class="irab-term">المحروبَ:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">فينا:</span> متعلقان بمحذوف حال.</div><div class="irab-item"><span class="irab-term">مالَه:</span> بدل اشتمال من «المحروب» أو مفعول ثانٍ على التضمين.</div><div class="irab-item"><span class="irab-term">بقباب:</span> متعلقان بـ«نجبر».</div><div class="irab-item"><span class="irab-term">وجفان وخدم:</span> معطوفات.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">التعداد:</span> القباب والجفان والخدم تغطي السكن والطعام والخدمة.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فاعلاتن فاعلن ‖ فعلاتن فعلاتن فعلن.</p></div></div></div></div><div class="verse-card" id="v7"><div class="verse-header" onclick="toggleVerse('v7')"><span class="verse-number">٧</span><span class="verse-text">نُقُلٌ لِلَّحْمِ فِي مَشْتاتِنا <span class="hemistich-separator">●</span> عُقُرٌ لِلنِّيبِ طَرّادُو القَرَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">نقل للحم في مشتاتنا ... عقر للنيب طرادو القرم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>نحن ننقل اللحم إلى الناس في شتائنا، نعقر النوق المسنّة، ونطرد شهوة اللحم عن الجائعين.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">نُقُل:</span> جمع نَقول، الكثير النقل للّحم إلى الضيفان والجيران.</div><div class="vocab-item"><span class="vocab-term">عُقُر:</span> جمع عَقور، الكثير العقر.</div><div class="vocab-item"><span class="vocab-term">النِّيب:</span> جمع ناب، الناقة المسنّة.</div><div class="vocab-item"><span class="vocab-term">القَرَم:</span> شدة الشهوة إلى اللحم.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">نقلٌ:</span> خبر لمبتدأ محذوف.</div><div class="irab-item"><span class="irab-term">للحم:</span> متعلقان بـ«نقل».</div><div class="irab-item"><span class="irab-term">في مشتاتنا:</span> متعلقان بـ«نقل».</div><div class="irab-item"><span class="irab-term">عقرٌ:</span> خبر ثانٍ.</div><div class="irab-item"><span class="irab-term">للنيب:</span> متعلقان بـ«عقر».</div><div class="irab-item"><span class="irab-term">طرّادو:</span> خبر ثالث مرفوع بالواو.</div><div class="irab-item"><span class="irab-term">القرم:</span> مضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">جموع المبالغة:</span> «نقل، عقر، طرّادو» ثلاث صيغ مبالغة متتابعة.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فاعلاتن فاعلن ‖ فعلاتن فاعلاتن فاعلن.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎓</span> ملاحظة نقدية أكاديمية</div><div class="scholarly-item"><span class="scholarly-term">ضبط «القرم»:</span> المطبوع غير مضبوط، والمعنى يرجّح «القَرَم» (شهوة اللحم) لا «القُرُم» (الفحول)، لأن البيت كله في إطعام اللحم.</div></div></div></div><div class="verse-card" id="v8"><div class="verse-header" onclick="toggleVerse('v8')"><span class="verse-number">٨</span><span class="verse-text">نُزُعُ الجاهِلِ فِي مَجْلِسِنا <span class="hemistich-separator">●</span> فَتَرى المَجْلِسَ فِينا كَالحَرَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">نزع الجاهل في مجلسنا ... فترى المجلس فينا كالحرم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>نحن نكفّ الجاهل عن سفهه في مجلسنا، فترى المجلس عندنا آمناً كالحرم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">نُزُع:</span> جمع نازع، الكافّ المانع.</div><div class="vocab-item"><span class="vocab-term">الحرم:</span> حرم مكة، رمز الأمن.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">نزعُ:</span> خبر لمبتدأ محذوف.</div><div class="irab-item"><span class="irab-term">الجاهل:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">في مجلسنا:</span> متعلقان بـ«نزع».</div><div class="irab-item"><span class="irab-term">فترى:</span> الفاء عاطفة، ومضارع.</div><div class="irab-item"><span class="irab-term">المجلسَ:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">فينا:</span> متعلقان بمحذوف حال.</div><div class="irab-item"><span class="irab-term">كالحرم:</span> متعلقان بمحذوف مفعول ثانٍ أو حال.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">التشبيه:</span> المجلس بالحرم، وهو تشبيه دالّ على حضور حرم مكة في الوعي الجاهلي مكاناً للأمن.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فعلاتن فعلن ‖ فعلاتن فعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v9"><div class="verse-header" onclick="toggleVerse('v9')"><span class="verse-number">٩</span><span class="verse-text">وَتَفَرَّعْنا مِنِ ابْنَيْ وائِلٍ <span class="hemistich-separator">●</span> هامَةَ العِزِّ وَخُرْطُومَ الكَرَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">وتفرعنا من ابني وائل ... هامة العز وخرطوم الكرم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>وعلونا من بني وائل (بكر وتغلب) أعلى مقام العزّ وأشرف أنف الكرم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">تفرّعنا:</span> علونا، قال اللسان (فرع): «وتفرّع فلانٌ القومَ: علاهم».</div><div class="vocab-item"><span class="vocab-term">ابنا وائل:</span> بكر وتغلب.</div><div class="vocab-item"><span class="vocab-term">الهامة:</span> الرأس.</div><div class="vocab-item"><span class="vocab-term">الخرطوم:</span> الأنف، والمراد المقدَّم.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">وتفرّعنا:</span> فعل وفاعل.</div><div class="irab-item"><span class="irab-term">من ابني:</span> متعلقان بمحذوف حال، و«ابني» مجرور بالياء (مثنى).</div><div class="irab-item"><span class="irab-term">وائل:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">هامةَ:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">العز:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">وخرطومَ الكرم:</span> معطوف ومضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الاستعارة المكنية:</span> جعل للعز هامة وللكرم خرطوماً، فهما كائنان يُعلى عليهما.</div><div class="balagha-item"><span class="balagha-term">الفخر على تغلب:</span> «من ابني وائل» يُدخل تغلب، العدوّ في حرب البسوس، في الدائرة ثم يعلو عليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فاعلاتن فاعلن ‖ فاعلاتن فعلاتن فاعلن.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🔀</span> تحقيق الرواية وتخريج البيت</div><div class="tbl-wrap"><table class="data-table src-table"><tr><th>المصدر</th><th>الموضع</th><th>الشطر</th><th>نص الرواية (المخالف لرواية ابن الشجري مظلَّل)</th><th>الحكم</th></tr><tr><td>لسان العرب</td><td>مادة (فرع)</td><td>الصدر</td><td class="riw">وتفرعنا <mark>،</mark> من ابني</td><td><b>مخالف</b></td></tr></table></div><div class="context-box"><p>في اللسان (فرع): «وجرثومَ الكرم»، والجرثوم: الأصل؛ و«الخرطوم» عند ابن الشجري أنسب لـ«هامة» في التقابل (الرأس والأنف). ولم يسمّ اللسان قائله بل قال: «قال الشاعر».</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📚</span> الشاهد النحوي واللغوي</div><div class="scholarly-item"><span class="scholarly-term">الشاهد المعجمي:</span> في اللسان (فرع) على «تفرّع القومَ: علاهم».</div></div></div></div><div class="verse-card" id="v10"><div class="verse-header" onclick="toggleVerse('v10')"><span class="verse-number">١٠</span><span class="verse-text">حِينَ يُحْمى البَأْسُ يَحْمِي سِرْبَنا <span class="hemistich-separator">●</span> واضِحُو الأَوْجُهِ مَعْرُوفُو العَلَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">حين يحمى البأس يحمي سربنا ... واضحو الأوجه معروفو العلم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>حين تشتد الحرب يحمي جماعتنا رجالٌ بيض الوجوه، معروفو الراية والعلامة.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">يُحمى البأس:</span> تشتد الحرب.</div><div class="vocab-item"><span class="vocab-term">السِّرب:</span> الجماعة، أو المال الراعي، أو النساء.</div><div class="vocab-item"><span class="vocab-term">العَلَم:</span> الراية، أو العلامة؛ وفيه تلميح إلى حلق الرؤوس علامةً يوم التحالق.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">حين:</span> ظرف.</div><div class="irab-item"><span class="irab-term">يُحمى البأسُ:</span> فعل مبني للمجهول ونائب فاعل.</div><div class="irab-item"><span class="irab-term">يحمي:</span> مضارع.</div><div class="irab-item"><span class="irab-term">سربنا:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">واضحو:</span> فاعل مرفوع بالواو.</div><div class="irab-item"><span class="irab-term">الأوجه:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">معروفو العلم:</span> نعت ومضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الجناس:</span> «يُحمى / يحمي» جناس تام مع اختلاف البناء.</div><div class="balagha-item"><span class="balagha-term">التلميح:</span> «معروفو العلم» يعود إلى <a class="vchip" href="#v1">١</a> (العلامة يوم التحالق)، فيُحكم البناء.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فاعلاتن فاعلن ‖ فاعلاتن فعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v11"><div class="verse-header" onclick="toggleVerse('v11')"><span class="verse-number">١١</span><span class="verse-text">بِحُساماتٍ تَراها رُسُباً <span class="hemistich-separator">●</span> فِي الضَّرِيباتِ مُتِرّاتِ العُصُمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤٠</span></div><div class="shajari-box"><div class="sh-verse">بحسامات تراها رسبا ... في الضريبات مترات العصم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>(يحمونه) بسيوف تراها تغوص في مواضع الضرب، قاطعات المعاصم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">رُسُب:</span> جمع رسوب، السيف الذي يغيب في الضريبة.</div><div class="vocab-item"><span class="vocab-term">الضريبات:</span> مواضع الضرب.</div><div class="vocab-item"><span class="vocab-term">مُتِرّات:</span> قاطعات، من «أترّ» أي قطع وأندر.</div><div class="vocab-item"><span class="vocab-term">العُصُم:</span> جمع عِصام، أو المعاصم.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">بحساماتٍ:</span> متعلقان بـ«يحمي».</div><div class="irab-item"><span class="irab-term">تراها:</span> فعل وفاعل مستتر ومفعول.</div><div class="irab-item"><span class="irab-term">رسباً:</span> مفعول ثانٍ أو حال.</div><div class="irab-item"><span class="irab-term">في الضريبات:</span> متعلقان بـ«رسباً».</div><div class="irab-item"><span class="irab-term">متراتِ:</span> نعت لـ«حسامات» أو حال ثانية.</div><div class="irab-item"><span class="irab-term">العصم:</span> مضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الصورة الحركية:</span> السيف يرسب كالحجر في الماء، استعارة الماء للجسد المضروب.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فاعلاتن فعلن ‖ فاعلاتن فعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v12"><div class="verse-header" onclick="toggleVerse('v12')"><span class="verse-number">١٢</span><span class="verse-text">وَفُحُولٍ هَيْكَلاتٍ وُقُحٍ <span class="hemistich-separator">●</span> أَعْوَجِيّاتٍ عَلى الشَّأْوِ أُزُمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">وفحول هيكلات وقح ... أعوجيات على الشأو أزم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>وبخيلٍ فحولٍ ضخام الأجسام، صلبة الحوافر، من نسل أعوج، صابرة على طول الجري.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">الهيكل:</span> الفرس الضخم.</div><div class="vocab-item"><span class="vocab-term">وُقُح:</span> صلبة الحوافر (وانظر شرح ابن الشجري في الرائية ب٤٥ من القصيدة ١١).</div><div class="vocab-item"><span class="vocab-term">الشأو:</span> الطَّلَق والغاية.</div><div class="vocab-item"><span class="vocab-term">أُزُم:</span> جمع أَزوم، الصابر العاضّ على الشيء.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">وفحولٍ:</span> معطوف على «حسامات».</div><div class="irab-item"><span class="irab-term">هيكلاتٍ:</span> نعت.</div><div class="irab-item"><span class="irab-term">وقحٍ:</span> نعت ثانٍ.</div><div class="irab-item"><span class="irab-term">أعوجياتٍ:</span> نعت ثالث.</div><div class="irab-item"><span class="irab-term">على الشأو:</span> متعلقان بـ«أزم».</div><div class="irab-item"><span class="irab-term">أزمْ:</span> نعت رابع.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">التطابق مع الرائية:</span> «وقح» و«أعوجيات» بلفظها في الرائية ب٤٤-ب٤٥.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فاعلاتن فعلن ‖ فاعلاتن فاعلاتن فعلن.</p></div></div></div></div><div class="verse-card" id="v13"><div class="verse-header" onclick="toggleVerse('v13')"><span class="verse-number">١٣</span><span class="verse-text">بَزُّنا لِلْحَرْبِ إِمّا كَشَفَتْ <span class="hemistich-separator">●</span> مُقْرَباتُ الخَيْلِ يَعْلُكْنَ اللُّجُمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">بزنا للحرب إما كشفت ... مقربات الخيل يعلكن اللجم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>عدّتنا للحرب إذا كشفت عن ساقها الخيلُ المقرَّبة المكرَّمة، تعلك اللجم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">البزّ:</span> السلاح والعدّة.</div><div class="vocab-item"><span class="vocab-term">مقربات الخيل:</span> الكرائم التي تُقرَّب من البيوت فلا تُترك في المرعى.</div><div class="vocab-item"><span class="vocab-term">يعلكن اللجم:</span> يمضغنها من النشاط.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">بزّنا:</span> مبتدأ ومضاف إليه.</div><div class="irab-item"><span class="irab-term">للحرب:</span> متعلقان بـ«بزّ».</div><div class="irab-item"><span class="irab-term">إمّا:</span> «إن» الشرطية و«ما» الزائدة.</div><div class="irab-item"><span class="irab-term">كشفت:</span> فعل الشرط، والفاعل مستتر (الحرب)، وجوابه محذوف.</div><div class="irab-item"><span class="irab-term">مقرباتُ:</span> خبر المبتدأ.</div><div class="irab-item"><span class="irab-term">الخيل:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">يعلكن اللجم:</span> جملة حال.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الكناية:</span> «كشفت» عن اشتداد الحرب، و«يعلكن اللجم» عن النشاط والتحفز.</div><div class="balagha-item"><span class="balagha-term">الاعتراض:</span> جملة الشرط «إمّا كشفت» معترضة بين المبتدأ وخبره.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فاعلاتن فعلن ‖ فاعلاتن فاعلاتن فاعلن.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📚</span> الشاهد النحوي واللغوي</div><div class="scholarly-item"><span class="scholarly-term">«إمّا» الشرطية:</span> «إمّا كشفت» شاهد على إدغام نون «إن» في «ما» الزائدة.</div></div></div></div><div class="verse-card" id="v14"><div class="verse-header" onclick="toggleVerse('v14')"><span class="verse-number">١٤</span><span class="verse-text">تَتَّقِي الأَرْضَ بِرُحٍّ وُقُحٍ <span class="hemistich-separator">●</span> وُرُقٍ يَقْعَرْنَ أَنْباكَ الأَكَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">تتقي الأرض برح وقح ... ورق يقعرن أنباك الأكم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>تتقي الأرض بحوافر واسعة صلبة، رمادية اللون، تقتلع روابي التلال.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">الرُّحّ:</span> جمع أرحّ، الحافر الواسع.</div><div class="vocab-item"><span class="vocab-term">وُرُق:</span> جمع أورق، ما لونه كالرماد.</div><div class="vocab-item"><span class="vocab-term">يقعرن:</span> يقتلعن من الأصل.</div><div class="vocab-item"><span class="vocab-term">الأنباك:</span> قال اللسان (نبك): «النَّبَك: ما ارتفع من الأرض»، و«النِّباك: التلال الصغار».</div><div class="vocab-item"><span class="vocab-term">الأكم:</span> جمع أكمة، التل.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">تتقي الأرضَ:</span> فعل وفاعل مستتر ومفعول.</div><div class="irab-item"><span class="irab-term">برحٍّ:</span> متعلقان بـ«تتقي».</div><div class="irab-item"><span class="irab-term">وقحٍ:</span> نعت.</div><div class="irab-item"><span class="irab-term">ورقٍ:</span> نعت ثانٍ.</div><div class="irab-item"><span class="irab-term">يقعرن:</span> جملة نعت.</div><div class="irab-item"><span class="irab-term">أنباكَ:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">الأكم:</span> مضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">المبالغة:</span> الحوافر تقتلع التلال، وهي صورة قوة مفرطة.</div><div class="balagha-item"><span class="balagha-term">التناص الداخلي:</span> «تتقي الأرض» بلفظها في الرائية ب٥٥.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فاعلاتن فعلاتن فعلن ‖ فعلاتن فاعلاتن فاعلن.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🔀</span> تحقيق الرواية وتخريج البيت</div><div class="tbl-wrap"><table class="data-table src-table"><tr><th>المصدر</th><th>الموضع</th><th>الشطر</th><th>نص الرواية (المخالف لرواية ابن الشجري مظلَّل)</th><th>الحكم</th></tr><tr><td>لسان العرب</td><td>مادة (نبك)</td><td>الصدر</td><td class="riw">تتقي الأرض برح وقح</td><td>مطابق</td></tr></table></div><div class="context-box"><p>في اللسان (نبك): «ورقٍ <strong>تُقعِر</strong> أنباك الأكم»، والإفراد على معنى الجماعة.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📚</span> الشاهد النحوي واللغوي</div><div class="scholarly-item"><span class="scholarly-term">الشاهد المعجمي:</span> في اللسان (نبك).</div></div></div></div><div class="verse-card" id="v15"><div class="verse-header" onclick="toggleVerse('v15')"><span class="verse-number">١٥</span><span class="verse-text">خُلُجُ الشَّدِّ مُلِحّاتٌ إِذا <span class="hemistich-separator">●</span> شالَتِ الأَيْدِي عَلَيْها بِالجِذَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">خلج الشد ملحات إذا ... شالت الأيدي عليها بالجذم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>هي سريعة العدو تنتزع الجري انتزاعاً، ملحّة في السير، إذا رفعت الأيدي عليها السياط.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">خُلُج:</span> جمع خَلوج، السريعة كأنها تختلج الجري.</div><div class="vocab-item"><span class="vocab-term">الشدّ:</span> العدو.</div><div class="vocab-item"><span class="vocab-term">ملحّات:</span> مداومات على الجري.</div><div class="vocab-item"><span class="vocab-term">الجِذَم:</span> جمع جِذْمة، القطعة من السوط.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">خلجُ:</span> خبر لمبتدأ محذوف.</div><div class="irab-item"><span class="irab-term">الشدّ:</span> مضاف إليه.</div><div class="irab-item"><span class="irab-term">ملحّاتٌ:</span> خبر ثانٍ.</div><div class="irab-item"><span class="irab-term">إذا:</span> ظرفية شرطية.</div><div class="irab-item"><span class="irab-term">شالت الأيدي:</span> فعل وفاعل.</div><div class="irab-item"><span class="irab-term">عليها:</span> متعلقان بـ«شالت».</div><div class="irab-item"><span class="irab-term">بالجذم:</span> متعلقان بـ«شالت».</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الكناية:</span> «شالت الأيدي بالجذم» عن حثّ الخيل بالسياط.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فعلاتن فعلن ‖ فاعلاتن فاعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v16"><div class="verse-header" onclick="toggleVerse('v16')"><span class="verse-number">١٦</span><span class="verse-text">قُدُماً تَنْضُو إِلى الدّاعِي إِذا <span class="hemistich-separator">●</span> خَلَّلَ الدّاعِي بِدَعْوى ثُمَّ عَمّْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">قدما تنضو إلى الداعي إذا ... خلل الداعي بدعوى ثم عم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>(نحن) نندفع إلى الداعي إلى القتال متقدمين، سواء خصّ الداعي قوماً بدعوته أو عمّ الناس.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">قُدُماً:</span> متقدمين.</div><div class="vocab-item"><span class="vocab-term">تنضو:</span> تخرج مسرعة، من نضا السيف: سلّه.</div><div class="vocab-item"><span class="vocab-term">خلّل:</span> خصّ بعضاً دون بعض.</div><div class="vocab-item"><span class="vocab-term">عمّ:</span> دعا الجميع.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">قدماً:</span> حال منصوبة.</div><div class="irab-item"><span class="irab-term">تنضو:</span> مضارع، والفاعل مستتر (الخيل أو الجماعة).</div><div class="irab-item"><span class="irab-term">إلى الداعي:</span> متعلقان بـ«تنضو».</div><div class="irab-item"><span class="irab-term">إذا خلّل الداعي:</span> جملة الشرط.</div><div class="irab-item"><span class="irab-term">بدعوى:</span> متعلقان بـ«خلّل».</div><div class="irab-item"><span class="irab-term">ثم عمّ:</span> معطوف.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الطباق:</span> «خلّل / عمّ» (الخصوص والعموم)، وهو المعنى نفسه الذي في الرائية ب٣٧ («الجفلى / ينتقر») ولكن في سياق الحرب لا الضيافة.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فاعلاتن فاعلن ‖ فاعلاتن فعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v17"><div class="verse-header" onclick="toggleVerse('v17')"><span class="verse-number">١٧</span><span class="verse-text">بِشَبابٍ وَكُهُولٍ نُهُدٍ <span class="hemistich-separator">●</span> كَلُيُوثٍ بَيْنَ عِرِّيسِ الأَجَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">بشباب وكهول نهد ... كليوث بين عريس الأجم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>(ننهض) بشبابٍ وكهولٍ أشدّاء مرتفعين، كأسود بين عرائن الغابات.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">النُّهُد:</span> جمع نهد، المرتفع الضخم.</div><div class="vocab-item"><span class="vocab-term">العِرّيس:</span> مأوى الأسد.</div><div class="vocab-item"><span class="vocab-term">الأجم:</span> جمع أجمة، الشجر الملتف.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">بشباب:</span> متعلقان بـ«تنضو».</div><div class="irab-item"><span class="irab-term">وكهول:</span> معطوف.</div><div class="irab-item"><span class="irab-term">نهدٍ:</span> نعت.</div><div class="irab-item"><span class="irab-term">كليوث:</span> متعلقان بمحذوف نعت ثانٍ.</div><div class="irab-item"><span class="irab-term">بين:</span> ظرف.</div><div class="irab-item"><span class="irab-term">عرّيس الأجم:</span> مضاف إليه ومضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">الطباق:</span> «شباب / كهول»، أي القبيلة كلها بمختلف أعمارها.</div><div class="balagha-item"><span class="balagha-term">التشبيه:</span> بالليوث في العرائن.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فعلاتن فعلن ‖ فعلاتن فاعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v18"><div class="verse-header" onclick="toggleVerse('v18')"><span class="verse-number">١٨</span><span class="verse-text">وَنَكُرُّ الخَيْلَ فِي مَكْرُوهِها <span class="hemistich-separator">●</span> حِينَ لا يَعْطِفُ إِلّا ذُو كَرَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">ونكر الخيل في مكروهها ... حين لا يعطف إلا ذو كرم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>ونعطف الخيل على العدو فيما تكره من القتال، حين لا يعطف إلا الكريم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">نكرّ:</span> نعطف ونرجع بها على العدو.</div><div class="vocab-item"><span class="vocab-term">يعطف:</span> يرجع على العدو بعد الانهزام.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">ونكرّ الخيلَ:</span> فعل وفاعل مستتر ومفعول.</div><div class="irab-item"><span class="irab-term">في مكروهها:</span> متعلقان بـ«نكرّ».</div><div class="irab-item"><span class="irab-term">حين:</span> ظرف.</div><div class="irab-item"><span class="irab-term">لا يعطف:</span> مضارع منفي.</div><div class="irab-item"><span class="irab-term">إلا:</span> أداة حصر.</div><div class="irab-item"><span class="irab-term">ذو:</span> فاعل مرفوع بالواو.</div><div class="irab-item"><span class="irab-term">كرم:</span> مضاف إليه.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">القصر:</span> بالنفي والاستثناء.</div><div class="balagha-item"><span class="balagha-term">التطابق البنيوي:</span> البيت صورة من الرائية ب٤١ بالتركيب نفسه: «نمسك الخيل على مكروهها ... حين لا يمسكها إلا الصبر».</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فاعلاتن فاعلن ‖ فاعلاتن فعلاتن فاعلن.</p></div></div></div></div><div class="verse-card" id="v19"><div class="verse-header" onclick="toggleVerse('v19')"><span class="verse-number">١٩</span><span class="verse-text">نَذَرُ الأَبْطالَ صَرْعى بَيْنَها <span class="hemistich-separator">●</span> تَعْكُفُ العِقْبانُ فِيها وَالرَّخَمْ</span><span class="toggle-icon">▼</span></div><div class="verse-body"><div class="analysis-section"><div class="section-title"><span class="icon">📜</span> نص ابن الشجري وشرحه <span class="pg">ط. الاعتماد ١٩٢٥، ص٤١</span></div><div class="shajari-box"><div class="sh-verse">نذر الأبطال صرعى بينها ... تعكف العقبان فيها والرخم</div><div class="sh-note"><em>لم يعلّق ابن الشجري على هذا البيت بشيء.</em></div></div></div><div class="analysis-section"><div class="section-title"><span class="icon">📖</span> المعنى العام</div><p>نترك الأبطال صرعى بين الخيل، تُقيم عليهم العقبان والرخم تأكل منهم.</p></div><div class="analysis-section"><div class="section-title"><span class="icon">📝</span> المعجم والمفردات</div><div class="vocab-item"><span class="vocab-term">تعكف:</span> تقيم وتلازم.</div><div class="vocab-item"><span class="vocab-term">الرَّخَم:</span> طائر يأكل الجيف.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">⚙️</span> الإعراب</div><div class="irab-item"><span class="irab-term">نذر:</span> مضارع، والفاعل مستتر (نحن).</div><div class="irab-item"><span class="irab-term">الأبطالَ:</span> مفعول به.</div><div class="irab-item"><span class="irab-term">صرعى:</span> حال.</div><div class="irab-item"><span class="irab-term">بينها:</span> ظرف.</div><div class="irab-item"><span class="irab-term">تعكف العقبانُ:</span> فعل وفاعل، والجملة حال ثانية.</div><div class="irab-item"><span class="irab-term">فيها:</span> متعلقان بـ«تعكف».</div><div class="irab-item"><span class="irab-term">والرخمْ:</span> معطوف.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">✨</span> البلاغة</div><div class="balagha-item"><span class="balagha-term">صورة الطير الملازم للجيش:</span> من الصور الجاهلية المتواترة (قارن النابغة: «إذا ما غزوا بالجيش حلّق فوقهم ...»).</div><div class="balagha-item"><span class="balagha-term">الختام بالموت:</span> تُختم القصيدة بمشهد الجثث والطير، دون حكمة ولا خلاصة، وهو ختام «مفتوح» نادر.</div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎵</span> العروض والإيقاع</div><div class="music-box"><p>فعلاتن فاعلاتن فاعلن ‖ فاعلاتن فاعلاتن فاعلن.</p></div></div><div class="analysis-section"><div class="section-title"><span class="icon">🎓</span> ملاحظة نقدية أكاديمية</div><div class="scholarly-item"><span class="scholarly-term">التطابق:</span> صدر البيت هو صدر الرائية ب٥١ «تذر الأبطال صرعى بينها» مع تغيير حرف المضارعة فقط.</div></div></div></div>
+<div class="academic-block"><h2>ثالثاً: الملحق التحليلي المكمِّل</h2><div class="nav-map"><a href="#m1"><span class="num">١</span> فرضية القراءة والإشكالية البحثية</a><a href="#m2"><span class="num">٢</span> المستوى الصوتي والصرفي</a><a href="#m3"><span class="num">٣</span> الحقول الدلالية</a><a href="#m4"><span class="num">٤</span> البناء التركيبي والأساليب</a><a href="#m5"><span class="num">٥</span> الروي والقافية والعروض</a><a href="#m6"><span class="num">٦</span> اللسانيات النصية والتداولية</a><a href="#m7"><span class="num">٧</span> التناص والتلقي</a><a href="#m8"><span class="num">٨</span> آفاق بحثية مقترحة</a></div></div>
+<div id="m1" class="academic-block"><h2>فرضية القراءة والإشكالية البحثية</h2><div class="method-note">فرضية القراءة: تفترض هذه الدراسة أن الميمية <strong>نص قبلي جماعي</strong> أكثر منها قصيدة ذاتية: لا نسيب فيها، ولا «أنا»، ولا حدث شخصي؛ وضمير «نحن» يسيطر عليها من أولها إلى آخرها. وهذا يجعلها أقرب إلى «نشيد قبلي» يُنسب إلى أشهر شاعر في القبيلة.</div>
+<h3>الإشكالية</h3>
+<ul class="clean-list"><li>هل الميمية لطرفة؟ قرائن الشك: (١) «لم يعرفها الأصمعي»؛ (٢) يوم التحالق سابق على زمن طرفة؛ (٣) تطابق ستة مواضع مع الرائية؛ (٤) خلوّها من النسيب، وهو سمة شعر طرفة.</li><li>قرائن الصحة: (١) أثبتها المفضل وأبو عبيدة؛ (٢) نسبها أبو الفرج إليه في موضعين؛ (٣) الفخر بأيام القبيلة المتقدمة شائع.</li></ul>
+<h3>الموقف المقترح</h3>
+<p>القصيدة «محتملة النسبة»، ويحسن أن يُشار إليها في الرسالة بعبارة: «الميمية المنسوبة إلى طرفة».</p></div><div id="m2" class="academic-block"><h2>المستوى الصوتي والصرفي</h2><ul class="clean-list"><li><strong>الروي</strong>: الميم الساكنة، صوت شفوي أنفي مغلق، يناسب الإيقاع الحاسم في الفخر.</li><li><strong>جموع المبالغة على «فُعُل»</strong>: نُقُل، عُقُر، نُزُع، رُسُب، وُقُح، أُزُم، خُلُج، نُهُد، قُدُم، وُرُق — كثافة عالية في ١٩ بيتاً.</li><li><strong>المصدر النادر «تِحلاق»</strong> <a class="vchip" href="#v1">١</a>.</li></ul></div><div id="m3" class="academic-block"><h2>الحقول الدلالية</h2><div class="tbl-wrap"><table class="data-table"><tr><th>الحقل</th><th>نماذج</th></tr><tr><td>الحرب والسلاح</td><td>التحالق، البأس، الحسامات، الضريبات، الأبطال، صرعى</td></tr><tr><td>الخيل</td><td>فحول، هيكلات، أعوجيات، مقربات، رحّ، خلج الشد</td></tr><tr><td>السيادة والكرم</td><td>رأس، سيد سادات، خضمّ، المحروب، الجفان، اللحم، النيب</td></tr><tr><td>الأخلاق الاجتماعية</td><td>الجار، ابن العم، الجاهل، المجلس، الحرم</td></tr><tr><td>الطبيعة الضارية</td><td>الليوث، الأجم، العقبان، الرخم</td></tr></table></div></div><div id="m4" class="academic-block"><h2>البناء التركيبي والأساليب</h2><ul class="clean-list"><li><strong>حذف المبتدأ المتكرر</strong>: «أجدر الناس»، «خير حيّ»، «نقل للحم»، «نزع الجاهل»، كلها أخبار لـ«نحن» محذوفة، فالقصيدة جملة اسمية طويلة.</li><li><strong>التضمين</strong>: <a class="vchip" href="#v3">٣</a>-<a class="vchip" href="#v4">٤</a>، <a class="vchip" href="#v10">١٠</a>-<a class="vchip" href="#v11">١١</a>-<a class="vchip" href="#v12">١٢</a>، <a class="vchip" href="#v16">١٦</a>-<a class="vchip" href="#v17">١٧</a>.</li><li><strong>الحصر بالنفي والاستثناء</strong>: <a class="vchip" href="#v18">١٨</a>.</li></ul></div><div id="m5" class="academic-block"><h2>الروي والقافية والعروض</h2><ul class="clean-list"><li><strong>البحر</strong>: الرمل التام، العروض والضرب محذوفان.</li><li><strong>المطلع غير مصرّع</strong>، خلافاً لعادة القصائد الطوال، وقد يدل على أن القصيدة <strong>قطعة</strong> من قصيدة أطول، أو أنها بدأت ببيت «سائلوا» لأنه الأشهر (وهو المغنّى).</li><li><strong>القافية</strong>: ميم ساكنة مسبوقة بحركة متنوعة (اللِّمَمْ، النَّعَمْ، البُهَمْ، خِضَمّْ)، وهو تنوع مقبول في القافية المقيدة.</li></ul></div><div id="m6" class="academic-block"><h2>اللسانيات النصية والتداولية</h2><ul class="clean-list"><li><strong>ضمير الجماعة</strong>: «نا/نحن» في كل بيت تقريباً، وهو أعلى كثافة لضمير الجماعة في المختارات.</li><li><strong>فعل الكلام الافتتاحي</strong>: «سائلوا» تحدٍّ يستدعي شهادة الآخر.</li><li><strong>غياب الذات الفردية</strong>: لا «أنا» في القصيدة كلها.</li></ul></div><div id="m7" class="academic-block"><h2>التناص والتلقي</h2><ul class="clean-list"><li><strong>مع الرائية</strong>: ستة مواضع تطابق (انظر الجدول في المقدمة).</li><li><strong>مع أخبار البسوس</strong>: يوم التحالق، والفند الزماني، وبنتاه (الأغاني ج٢٤ ص٨٤-٨٥).</li><li><strong>التلقي الغنائي</strong>: البيتان الأولان من الأصوات المغنّاة (الأغاني ج٥ ص٥٠)، وهذا يفسّر بقاءهما أكثر من سائر القصيدة.</li></ul></div><div id="m8" class="academic-block"><h2>آفاق بحثية مقترحة</h2><ul class="clean-list"><li>«الشعر المنسوب إلى طرفة»: دراسة في قضية النحل على ضوء شهادات الأصمعي.</li><li>«أيام البسوس في شعر بكر»: يوم التحالق نموذجاً.</li><li>«القوالب الصياغية المشتركة بين قصيدتي طرفة الرملتين»: مقاربة شفاهية (نظرية باري ولورد).</li></ul></div>
+<div id="fin1" class="academic-block"><h2>الخلاصة والمصادر</h2><h3>الخلاصة</h3>
+<p>ميمية طرفة في رواية ابن الشجري ١٩ بيتاً من الفخر القبلي الخالص بيوم التحالق، بلا نسيب ولا شرح. ويقدّمها ابن الشجري بتنبيه توثيقي نادر: «أثبتها المفضّل وأبو عبيدة، ولم يعرفها الأصمعي». والتطابق الكبير بينها وبين الرائية، مع تقدّم يوم التحالق على عصر طرفة، يجعل نسبتها إليه موضع نظر علمي.</p>
+<h3>المصادر والمراجع</h3>
+<ul class="clean-list"><li>ابن الشجري: مختارات شعراء العرب، مطبعة الاعتماد، ١٩٢٥م، ص٣٩-٤١.</li><li>الأصفهاني: الأغاني، دار الفكر: ج٥ ص٤٩-٥٠ (يوم التحالق)؛ ج٢٤ ص٨٤-٨٥ (الفند الزماني).</li><li>ابن منظور: لسان العرب، دار صادر: المواد عرج، نبه، فرع، نبك.</li></ul>
+<div class="method-note">مما يحسن الرجوع إليه: ديوان طرفة بشرح الأعلم، وأيام العرب في الجاهلية (جاد المولى وآخرون) لتاريخ يوم قضة، ومصادر الشعر الجاهلي لناصر الدين الأسد في قضية النحل.</div></div>
+</main>
+<script>
+  function toggleVerse(id){document.getElementById(id).classList.toggle('open');}
+  function expandAll(){document.querySelectorAll('.verse-card').forEach(c=>c.classList.add('open'));}
+  function collapseAll(){document.querySelectorAll('.verse-card').forEach(c=>c.classList.remove('open'));}
+  document.querySelectorAll('a[href^="#v"], .nav-map a').forEach(a=>a.addEventListener('click',function(e){
+    const t=document.querySelector(this.getAttribute('href')); if(!t) return; e.preventDefault();
+    if(t.classList.contains('verse-card')) t.classList.add('open'); t.scrollIntoView({behavior:'smooth'});}));
+</script>
+</body>
+</html>
